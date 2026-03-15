@@ -2,7 +2,7 @@ import streamlit as st
 import requests
 st.title("Wallpaper Viewer")
 
-API_KEY = "Your_API_KEY"
+API_KEY = st.secrets["PEXELS_API_KEY"]
 search=st.text_input("Enter wallpaper category")
 page= st.number_input("Select page number", min_value=1,step=1,value=1)
 is_clicked= st.button('Search',use_container_width=True, type='primary')
